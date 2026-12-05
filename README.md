@@ -1,6 +1,6 @@
 # Advanced Age Calculator
 
-A Java Swing-based desktop application that calculates your exact age in Years, Months, Days and Zodiac Sign from Date of Birth, with strict validation, custom exception handling and Light/Dark Mode. Built with OOP, Java 17 and NetBeans.
+A Java Swing based desktop application that calculates your exact age in Years, Months, Days and Zodiac Sign from Date of Birth, with strict validation, custom exception handling and Light/Dark Mode. Built with OOP, Java 17 and NetBeans.
 
 ## Features
 - Exact Age in Years, Months, Days
